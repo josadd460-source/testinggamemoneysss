@@ -1,0 +1,16 @@
+{
+  "name": "money-games",
+  "version": "2.0.0",
+  "description": "6-round online betting party game with 10 mini-games, public/private rooms, chat, and a 4x finale. Zero dependencies, pure Node.js.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "keywords": ["party-game", "betting", "multiplayer"],
+  "author": "",
+  "license": "ISC"
+}
